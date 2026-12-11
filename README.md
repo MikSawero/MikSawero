@@ -1,15 +1,15 @@
 <div align="center">
   <h1>Hi there, I'm Mikołaj 👋</h1>
-  <h3>Cybersecurity Master's Student @ Silesian University of Technology | QA Automation Engineer</h3>
+  <h3>Software Engineer (Python / C++ / Java) | Cybersecurity Master's Student</h3>
 </div>
 
 <hr>
 
 ### 👨‍💻 About Me
-- 🎓 Pursuing a **Master's degree in Cybersecurity** at **Politechnika Śląska**
-- 🧪 Experienced in **QA & Test Automation** (API testing, test frameworks, CI/CD)
-- 🛡️ Focused on **Network Security (SDN), Application Security, and DevSecOps**
-- 🔭 Featured work: SDN-based **DDoS anomaly detection** (`Ryu` / `Mininet`) and **secure file handling** in Python
+- 💻 **Software Developer** focused on **Python**, backend systems, automation, and networked applications
+- 🎓 Pursuing a **Master's degree in Cybersecurity** at **Silesian University of Technology (Politechnika Śląska)**
+- 🧪 Hands-on experience in **Test Automation, API testing, and CI/CD workflows**
+- ☁️ Experienced with **AWS cloud environments, Linux administration, and Active Directory**
 
 <br>
 
@@ -28,31 +28,32 @@
 
 <div align="center">
 
-**Programming & Scripting**  
+**Languages & Scripting**  
 <br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,bash,powershell" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,java,js,bash,powershell" />
 </a>
 
 <br><br>
 
-**QA Automation, Databases & Frameworks**  
+**Backend, Databases & Frameworks**  
 <br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=postman,postgres,qt,git" />
+  <img src="https://skillicons.dev/icons?i=postgres,qt,postman,git" />
+  <img src="https://skillicons.dev/icons?i=fastapi, pytest" />
 </a>
 
 <br><br>
 
-**Security, Networking & Environments**  
+**Cloud, Infrastructure & Security**  
 <br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker" />
+  <img src="https://skillicons.dev/icons?i=aws,linux,ubuntu,docker" />
 </a>
 <br>
+<img src="https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
 <img src="https://img.shields.io/badge/Mininet-2C3E50?style=for-the-badge&logo=linux&logoColor=white" />
 <img src="https://img.shields.io/badge/Ryu_SDN-00599C?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/AppSec-8B0000?style=for-the-badge&logo=owasp&logoColor=white" />
 
 </div>
 
