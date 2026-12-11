@@ -7,9 +7,9 @@
 
 ### 👨‍💻 About Me
 - 💻 **Software Developer** focused on **Python**, backend systems, automation, and networked applications
-- 🎓 Pursuing a **Master's degree in Cybersecurity** at **Silesian University of Technology (Politechnika Śląska)**
-- 🧪 Hands-on experience in **Test Automation, API testing, and CI/CD workflows**
-- ☁️ Experienced with **AWS cloud environments, Linux administration, and Active Directory**
+- 🎓 Pursuing a **Master's degree in Cybersecurity** at **WSB Academy in Dąbrowa Górnicza**
+- 🧪 Hands-on experience in **Test Automation, Integration Testing, 1st Line Support**
+- ☁️ Experienced with **AWS cloud environments, Linux & Windows administration, and Active Directory**
 
 <br>
 
