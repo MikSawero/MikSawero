@@ -24,6 +24,16 @@
 
 <hr>
 
+## 🚀 Featured Projects
+
+| Project | Description | Tech Stack | CI |
+| :--- | :--- | :--- | :---: |
+| **[ToDoApp](https://github.com/MikSawero/ToDoApp)** | Full-stack task, note & calendar workspace with JWT auth, PL/EN localization, dark mode, and Page Object Model E2E tests. | `Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker` `Playwright` | ![CI](https://github.com/MikSawero/ToDoApp/actions/workflows/ci.yml/badge.svg) |
+| **[DDoS-Ryu-Detector](https://github.com/MikSawero/DDoS-Ryu-Detector)** | Real-time DDoS anomaly detection system in Software-Defined Networks using an unsupervised PyTorch Autoencoder and Ryu SDN controller. | `Python` `PyTorch` `Ryu SDN` `Mininet` `OpenFlow` | — |
+| **[Reservatio](https://github.com/MikSawero/Reservatio)** | Modular JavaFX desktop hotel catalog & user management application built with MVC architecture, SQLite persistence, and JUnit 5 tests. | `Java 17+` `JavaFX` `Maven` `SQLite` `JUnit 5` `Mockito` | ![CI](https://github.com/MikSawero/Reservatio/actions/workflows/ci.yml/badge.svg) |
+
+<hr>
+
 ## 🛠️ Languages & Tech Stack
 
 <div align="center">
@@ -39,9 +49,12 @@
 **Backend, Databases & Frameworks**  
 <br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=postgres,qt,postman,git" />
-  <img src="https://skillicons.dev/icons?i=fastapi, pytest" />
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,sqlite,pytorch,qt,maven,postman,git" />
 </a>
+<br>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
 
 <br><br>
 
