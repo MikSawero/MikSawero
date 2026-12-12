@@ -29,7 +29,7 @@
 | Project | Description | Tech Stack | CI |
 | :--- | :--- | :--- | :---: |
 | **[ToDoApp](https://github.com/MikSawero/ToDoApp)** | Full-stack task, note & calendar workspace with JWT auth, PL/EN localization, dark mode, and Page Object Model E2E tests. | `Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker` `Playwright` | ![CI](https://github.com/MikSawero/ToDoApp/actions/workflows/ci.yml/badge.svg) |
-| **[DDoS-Ryu-Detector](https://github.com/MikSawero/DDoS-Ryu-Detector)** | Real-time DDoS anomaly detection system in Software-Defined Networks using an unsupervised PyTorch Autoencoder and Ryu SDN controller. | `Python` `PyTorch` `Ryu SDN` `Mininet` `OpenFlow` | — |
+| **[DDoS-Ryu-Detector](https://github.com/MikSawero/DDoS-Ryu-Detector)** | Real-time DDoS anomaly detection system in Software-Defined Networks using an unsupervised PyTorch Autoencoder and Ryu SDN controller. | `Python` `PyTorch` `Ryu SDN` `Mininet` `OpenFlow` | ![CI](https://github.com/MikSawero/DDoS-Ryu-Detector/actions/workflows/ci.yml/badge.svg) |
 | **[Reservatio](https://github.com/MikSawero/Reservatio)** | Modular JavaFX desktop hotel catalog & user management application built with MVC architecture, SQLite persistence, and JUnit 5 tests. | `Java 17+` `JavaFX` `Maven` `SQLite` `JUnit 5` `Mockito` | ![CI](https://github.com/MikSawero/Reservatio/actions/workflows/ci.yml/badge.svg) |
 
 <hr>
