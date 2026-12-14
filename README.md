@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm Mikołaj 👋</h1>
-  <h3>Software Engineer (Python / C++ / Java) | Cybersecurity Master's Student</h3>
+  <h3>Software Engineer (Python / Java / C++) | Test Automation & QA | Cybersecurity Master’s Student | AWS & Linux</h3>
 </div>
 
 <hr>
